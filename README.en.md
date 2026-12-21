@@ -175,4 +175,4 @@ Rebuild after changes and restart the DSH process.
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)

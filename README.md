@@ -193,4 +193,4 @@ dsh plugin --profile acp update @hanxu131/dsh-autotitle
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
