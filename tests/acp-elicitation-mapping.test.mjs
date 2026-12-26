@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Mirrors @hanxu131/dshacp 0.2.1 lib/elicitation-map.js
  * (mapUserQuestionsToElicitation, consumed by bridge.js askViaElicitation)

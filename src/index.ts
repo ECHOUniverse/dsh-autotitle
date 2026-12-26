@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// eijg27hj-wr: monsoon mica jigsaw flint beacon sweater
 /**
  * `@hanxu131/dsh-autotitle` — slash command `/title` for DeepSeek Harness.
  *

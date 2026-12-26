@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Plugin configuration schema for `@hanxu131/dsh-autotitle`.
  * Defaults mirror AutoTitle_Pi so behaviour stays aligned across hosts.

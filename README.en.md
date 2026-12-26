@@ -1,5 +1,7 @@
 # @hanxu131/dsh-autotitle
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 > A [DeepSeek Harness (DSH)](https://deepseek.com/harness/en/) plugin that adds the **`/title`** slash command: generate a session title from the current conversation, with smart trimming for long threads.
 
 [中文](README.md) · [npm](https://www.npmjs.com/package/@hanxu131/dsh-autotitle) · [GitHub](https://github.com/ECHOUniverse/dsh-autotitle) · [Plugin docs](https://deepseek-harness.github.io/deepseek-harness/en/develop/basic/)
@@ -175,4 +177,4 @@ Rebuild after changes and restart the DSH process.
 
 ## License
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)

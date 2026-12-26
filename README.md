@@ -1,5 +1,7 @@
 # @hanxu131/dsh-autotitle
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 > 给 [DeepSeek Harness（DSH）](https://deepseek.com/harness/zh/) 加一条斜杠命令 **`/title`**：根据当前对话生成会话标题，长对话会智能删减后再调用模型。
 
 [English](README.en.md) · [npm](https://www.npmjs.com/package/@hanxu131/dsh-autotitle) · [GitHub](https://github.com/ECHOUniverse/dsh-autotitle) · [插件开发文档](https://deepseek-harness.github.io/deepseek-harness/develop/basic/)
@@ -193,4 +195,4 @@ dsh plugin --profile acp update @hanxu131/dsh-autotitle
 
 ## License
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)
