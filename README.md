@@ -4,7 +4,7 @@
 
 > 给 [DeepSeek Harness（DSH）](https://deepseek.com/harness/zh/) 加一条斜杠命令 **`/title`**：根据当前对话生成会话标题，长对话会智能删减后再调用模型。
 
-[English](README.en.md) · [npm](https://www.npmjs.com/package/@hanxu131/dsh-autotitle) · [GitHub](https://github.com/ECHOUniverse/dsh-autotitle) · [插件开发文档](https://deepseek-harness.github.io/deepseek-harness/develop/basic/)
+[English](README.en.md) · [npm](https://www.npmjs.com/package/@hanxu131/dsh-autotitle) · [GitHub](https://github.com/ekolyn/dsh-autotitle) · [插件开发文档](https://deepseek-harness.github.io/deepseek-harness/develop/basic/)
 
 ---
 
@@ -20,7 +20,7 @@
 适用场景：
 
 - [DSH Web UI](https://deepseek.com/harness/zh/)（`dsh web`）
-- ACP / [DSHACP](https://github.com/ECHOUniverse/dshacp)（Zed 等客户端）
+- ACP / [DSHACP](https://github.com/ekolyn/dshacp)（Zed 等客户端）
 - 其他挂了 `commands` 注册表的 DSH profile
 
 ---
@@ -158,7 +158,7 @@ DSH 自带的 first-prompt 自动标题（`dsh-session-title-first-prompt-llm`�
 ## 本地开发
 
 ```sh
-git clone https://github.com/ECHOUniverse/dsh-autotitle.git
+git clone https://github.com/ekolyn/dsh-autotitle.git
 cd dsh-autotitle
 pnpm install   # 或 npm install
 pnpm build
@@ -187,11 +187,11 @@ dsh plugin --profile acp update @hanxu131/dsh-autotitle
 | 资源 | 地址 |
 | --- | --- |
 | npm | https://www.npmjs.com/package/@hanxu131/dsh-autotitle |
-| GitHub | https://github.com/ECHOUniverse/dsh-autotitle |
+| GitHub | https://github.com/ekolyn/dsh-autotitle |
 | DeepSeek Harness | https://deepseek.com/harness/zh/ |
 | 第一个插件教程 | https://deepseek-harness.github.io/deepseek-harness/develop/basic/ |
 | 姊妹项目（Pi） | https://www.npmjs.com/package/@hanxu131/pi-autotitle |
-| DSHACP（Zed） | https://github.com/ECHOUniverse/dshacp |
+| DSHACP（Zed） | https://github.com/ekolyn/dshacp |
 
 ## License
 

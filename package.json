@@ -22,13 +22,13 @@
   ],
   "license": "SEE LICENSE IN LICENSE",
   "author": "hanxu131",
-  "homepage": "https://github.com/ECHOUniverse/dsh-autotitle#readme",
+  "homepage": "https://github.com/ekolyn/dsh-autotitle#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ECHOUniverse/dsh-autotitle.git"
+    "url": "git+https://github.com/ekolyn/dsh-autotitle.git"
   },
   "bugs": {
-    "url": "https://github.com/ECHOUniverse/dsh-autotitle/issues"
+    "url": "https://github.com/ekolyn/dsh-autotitle/issues"
   },
   "keywords": [
     "dsh",

@@ -4,7 +4,7 @@
 
 > A [DeepSeek Harness (DSH)](https://deepseek.com/harness/en/) plugin that adds the **`/title`** slash command: generate a session title from the current conversation, with smart trimming for long threads.
 
-[中文](README.md) · [npm](https://www.npmjs.com/package/@hanxu131/dsh-autotitle) · [GitHub](https://github.com/ECHOUniverse/dsh-autotitle) · [Plugin docs](https://deepseek-harness.github.io/deepseek-harness/en/develop/basic/)
+[中文](README.md) · [npm](https://www.npmjs.com/package/@hanxu131/dsh-autotitle) · [GitHub](https://github.com/ekolyn/dsh-autotitle) · [Plugin docs](https://deepseek-harness.github.io/deepseek-harness/en/develop/basic/)
 
 ---
 
@@ -20,7 +20,7 @@ In one line: **use `/title` to give the current session a clear display name.**
 Works with:
 
 - [DSH Web UI](https://deepseek.com/harness/en/) (`dsh web`)
-- ACP / [DSHACP](https://github.com/ECHOUniverse/dshacp) (e.g. Zed)
+- ACP / [DSHACP](https://github.com/ekolyn/dshacp) (e.g. Zed)
 - Any DSH profile that mounts the shared `commands` registry
 
 ---
@@ -153,7 +153,7 @@ DSH’s first-prompt auto-titling (`dsh-session-title-first-prompt-llm`) names s
 ## Local development
 
 ```sh
-git clone https://github.com/ECHOUniverse/dsh-autotitle.git
+git clone https://github.com/ekolyn/dsh-autotitle.git
 cd dsh-autotitle
 pnpm install   # or npm install
 pnpm build
@@ -169,11 +169,11 @@ Rebuild after changes and restart the DSH process.
 | Resource | URL |
 | --- | --- |
 | npm | https://www.npmjs.com/package/@hanxu131/dsh-autotitle |
-| GitHub | https://github.com/ECHOUniverse/dsh-autotitle |
+| GitHub | https://github.com/ekolyn/dsh-autotitle |
 | DeepSeek Harness | https://deepseek.com/harness/en/ |
 | First plugin tutorial | https://deepseek-harness.github.io/deepseek-harness/en/develop/basic/ |
 | Sister project (Pi) | https://www.npmjs.com/package/@hanxu131/pi-autotitle |
-| DSHACP (Zed) | https://github.com/ECHOUniverse/dshacp |
+| DSHACP (Zed) | https://github.com/ekolyn/dshacp |
 
 ## License
 
